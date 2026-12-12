@@ -1,7 +1,7 @@
 # Prototipe Sistem Pendeteksi Gerakan dan Kondisi Diam Menggunakan Sensor MPU6050 Berbasis ESP32
 
 Proyek kelompok NN - Mata Kuliah [isi nama mata kuliah]
-Anggota: [nama 1], [nama 2], [nama 3]
+Anggota: [Nuq Aqmarina], [Fahrizal Prasetya], [Gde Nookie Carl]
 
 ## Tujuan Alat
 
